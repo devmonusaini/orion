@@ -1,0 +1,131 @@
+@import url('https://fonts.googleapis.com/css2?family=Outfit:wght@100..900&display=swap');
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+
+
+:root {
+  --color-main-background: #0e0b2a;
+  --color-background: #131a36;
+  --color-input-background: #141042;
+  --color-active-background: #39d0d81a;
+  --color-hover-background: #39d0d80c;
+  --text-color: #3bd0d8;
+  --text-color-2: #ace3e5;
+  --text-color-3: #ecedeeb3;
+  --text-color-4: #ffffff;
+
+  --border-color: #58f3cd;
+  --border-table-color: #5c5d5e5d;
+  --bg-board-color: rgba(59, 208, 216, .2);
+  --bg-board-color-2: rgba(59, 208, 216, 0);
+--heroui-box-shadow-medium: 0px 0px 15px 0px rgb(0 0 0 / 0.06), 0px 2px 30px 0px rgb(0 0 0 / 0.22), inset 0px 0px 1px 0px rgb(255 255 255 / 0.15);
+}
+
+[data-theme="dark"] {
+  --color-primary: #0F172A;
+  --color-secondary: #7C3AED;
+}
+
+
+
+*{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+ font-family: "Outfit", sans-serif;
+}
+
+select::-ms-expand {
+  display: none; /* IE/Edge */
+}
+
+
+select {
+  font-size: 12px; /* arrow font may match text */
+}
+
+.heading {
+  font-size: clamp(32px, 5vw, 64px);
+  line-height: clamp(32px, 6vw, 68px);
+}
+.heading-category{
+font-size: clamp(32px, 5vw, 36px);
+  line-height: clamp(32px, 6vw, 40px);
+}
+
+.scroll-hidden {
+  -ms-overflow-style: none;  /* IE and Edge */
+  scrollbar-width: none;     /* Firefox */
+}
+
+.scroll-hidden::-webkit-scrollbar {
+  display: none;  /* Chrome, Safari, Opera */
+}
+
+input[type=number]::-webkit-inner-spin-button,
+input[type=number]::-webkit-outer-spin-button {
+  -webkit-appearance: none;
+  margin: 0;
+}
+
+/* Hide arrows (Firefox) */
+input[type=number] {
+  -moz-appearance: textfield;
+}
+
+
+select {
+  background-image: url("data:image/svg+xml;utf8,<svg fill='white' height='16' viewBox='0 0 24 24' width='16' xmlns='http://www.w3.org/2000/svg'><path d='M7 10l5 5 5-5z'/></svg>");
+  background-repeat: no-repeat;
+  background-position: right 12px center;
+  background-size: 14px;
+  cursor: pointer;
+}
+
+/* Optional: remove default arrow in all browsers */
+select::-ms-expand {
+  display: none;
+}
+
+/* Remove default thumb */
+input[type="range"]::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  appearance: none;
+  height: 18px;
+  width: 18px;
+  border-radius: 50%;
+  background: #0e0b2a;
+  border: 2px solid #3BD0D8;
+  transition: all 0.2s ease;
+  cursor: grab;
+}
+
+/* When pressed (dragging) */
+input[type="range"]::-webkit-slider-thumb:active {
+  cursor: grabbing;
+  transform: scale(1.1);
+}
+
+/* Firefox support */
+input[type="range"]::-moz-range-thumb {
+  height: 18px;
+  width: 18px;
+  border-radius: 50%;
+  background: #0e0b2a;
+  border: 2px solid #3BD0D8;
+  cursor: grab;
+  transition: all 0.2s ease;
+}
+
+input[type="range"]::-moz-range-thumb:active {
+  cursor: grabbing;
+  border: 3px solid #3BD0D8;
+  /* transform: scale(1.1); */
+}
+
+/* Optional: smooth thumb transition */
+input[type="range"] {
+  transition: background 0.3s ease;
+}
